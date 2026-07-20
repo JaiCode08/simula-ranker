@@ -1,0 +1,39 @@
+{
+  "safety_matrix": {
+    "sfw": [
+      "sfw"
+    ],
+    "suggestive": [
+      "sfw",
+      "suggestive"
+    ],
+    "mature": [
+      "sfw",
+      "suggestive",
+      "mature"
+    ]
+  },
+  "valid_banner_positions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "pacing_bounds": [
+    0.7,
+    1.2
+  ],
+  "quality_bounds": [
+    0.8,
+    1.1
+  ],
+  "exploration_beta": 0.01,
+  "exploration_cap": 0.02,
+  "exploration_share": 0.1,
+  "near_tie_threshold": 0.002,
+  "random_seed": 42,
+  "blocked_advertisers": []
+}

@@ -1,0 +1,258 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "required_outputs",
+      "passed": true,
+      "detail": {
+        "required": 22,
+        "missing": []
+      }
+    },
+    {
+      "check": "partial_day_hours_exact",
+      "passed": true,
+      "detail": {
+        "partial_date": "2014-10-30",
+        "hours_utc": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reason": "The final date is partial; every day is compared on the hours observed that date."
+      }
+    },
+    {
+      "check": "common_hour_counts_recomputed",
+      "passed": true,
+      "detail": [
+        32082,
+        24539,
+        27450,
+        20296,
+        12132,
+        18744,
+        17471,
+        21708,
+        23907,
+        22956
+      ]
+    },
+    {
+      "check": "common_hour_label",
+      "passed": true,
+      "detail": [
+        "00,01,02,03,04,05"
+      ]
+    },
+    {
+      "check": "ctr_intervals_ordered",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "traffic_mix_feature_coverage",
+      "passed": true,
+      "detail": [
+        "C14",
+        "app_category",
+        "character_id",
+        "device_type",
+        "site_category"
+      ]
+    },
+    {
+      "check": "js_divergence_bounds",
+      "passed": true,
+      "detail": [
+        9.42850795557432e-05,
+        0.5929098226222722
+      ]
+    },
+    {
+      "check": "unseen_rate_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "conditional_feature_coverage",
+      "passed": true,
+      "detail": [
+        "app_category",
+        "banner_pos",
+        "device_type",
+        "safety_tier",
+        "site_category"
+      ]
+    },
+    {
+      "check": "selection_fold_coverage",
+      "passed": true,
+      "detail": [
+        "fold_1",
+        "fold_2",
+        "fold_3"
+      ]
+    },
+    {
+      "check": "selection_strategy_coverage",
+      "passed": true,
+      "detail": {
+        "fold_1": 4,
+        "fold_2": 4,
+        "fold_3": 4
+      }
+    },
+    {
+      "check": "same_rows_within_fold",
+      "passed": true,
+      "detail": {
+        "train_rows": {
+          "fold_1": 1,
+          "fold_2": 1,
+          "fold_3": 1
+        },
+        "validation_rows": {
+          "fold_1": 1,
+          "fold_2": 1,
+          "fold_3": 1
+        }
+      }
+    },
+    {
+      "check": "one_selected_half_life",
+      "passed": true,
+      "detail": [
+        {
+          "model": "recency_4d",
+          "half_life_days": 4.0,
+          "folds": 3,
+          "mean_log_loss": 0.4315156932127504,
+          "mean_roc_auc": 0.730851900468909,
+          "mean_brier": 0.1373424833401438,
+          "mean_ece_15": 0.0122770770132072,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "check": "selection_uses_mean_logloss",
+      "passed": true,
+      "detail": [
+        {
+          "half_life_days": 4.0,
+          "mean_log_loss": 0.4315156932127504,
+          "selected": true
+        },
+        {
+          "half_life_days": 7.0,
+          "mean_log_loss": 0.4315776287391946,
+          "selected": false
+        },
+        {
+          "half_life_days": 2.0,
+          "mean_log_loss": 0.431584804875043,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "check": "final_strategy_coverage",
+      "passed": true,
+      "detail": [
+        {
+          "model": "equal_weight",
+          "n": 206889
+        },
+        {
+          "model": "recency_4d",
+          "n": 206889
+        }
+      ]
+    },
+    {
+      "check": "adaptation_metrics_finite",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "recency_weights_nonuniform",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "final_models_saved",
+      "passed": true,
+      "detail": [
+        "C:\\Users\\jaico\\Documents\\Computer Science\\simula-ranker\\artifacts\\drift\\models\\catboost_final_recency_4d.cbm",
+        "C:\\Users\\jaico\\Documents\\Computer Science\\simula-ranker\\artifacts\\drift\\models\\catboost_final_equal_weight.cbm"
+      ]
+    },
+    {
+      "check": "final_predictions_finite",
+      "passed": true,
+      "detail": [
+        "pctr_equal_weight",
+        "pctr_recency_4d"
+      ]
+    },
+    {
+      "check": "final_predictions_bounded",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "final_prediction_rows_match_metrics",
+      "passed": true,
+      "detail": 206889
+    },
+    {
+      "check": "policy_is_labeled_simulation",
+      "passed": true,
+      "detail": {
+        "baseline_pctr": {
+          "simulated": true,
+          "counterfactual_outcomes_available": false
+        },
+        "adaptive_fatigue_exploration": {
+          "simulated": true,
+          "counterfactual_outcomes_available": false
+        }
+      }
+    },
+    {
+      "check": "policy_guardrail_and_concentration_success",
+      "passed": true,
+      "detail": {
+        "simulated": true,
+        "selection_events": 600,
+        "average_selected_pctr": 0.1738530310590754,
+        "repeated_selection_share": 0.8716666666666667,
+        "exposure_hhi": 0.2981611111111111,
+        "top_candidate_exposure_share": 0.3333333333333333,
+        "unique_candidates_selected": 5,
+        "relative_pctr_change_vs_baseline": -0.009873120349949,
+        "success_under_guardrail": true,
+        "pctr_guardrail": 0.01,
+        "candidate_source": "Stage 2 synthetic ranking demonstrations",
+        "counterfactual_outcomes_available": false
+      }
+    },
+    {
+      "check": "policy_more_unique_candidates",
+      "passed": true,
+      "detail": {
+        "baseline_pctr": 3,
+        "adaptive_fatigue_exploration": 5
+      }
+    },
+    {
+      "check": "causal_limitations_documented",
+      "passed": true,
+      "detail": true
+    }
+  ]
+}

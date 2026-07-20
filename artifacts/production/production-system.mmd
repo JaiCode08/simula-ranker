@@ -1,0 +1,26 @@
+flowchart LR
+    Request[Ranking request] --> Eligibility{Eligibility filter}
+    Eligibility -->|eligible candidates| Score[CatBoost + isotonic calibration]
+    Eligibility -->|none eligible| HouseAd[House ad / no-ad]
+
+    Score --> Policy[Pacing x fatigue x quality + exploration]
+    Policy --> Sort[Sort + near-tie rules]
+    Sort --> Response[Return winning candidate]
+
+    Score -. model unavailable .-> Prior[Cohort CTR prior fallback]
+    Prior --> Policy
+
+    Bundle[(Versioned model bundle)] --> Score
+    Response --> Log[Decision log]
+    HouseAd --> Log
+    Log --> Retrain[Offline retrain + validate + redeploy]
+    Retrain --> Bundle
+
+    classDef request fill:#e8f1ff,stroke:#2f6feb,color:#111;
+    classDef safety fill:#fff1f0,stroke:#cf222e,color:#111;
+    classDef model fill:#edfff3,stroke:#1a7f37,color:#111;
+    classDef store fill:#f6f0ff,stroke:#8250df,color:#111;
+    class Request,Response request;
+    class Eligibility,HouseAd safety;
+    class Score,Policy,Sort,Prior,Retrain model;
+    class Bundle,Log store;

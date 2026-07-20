@@ -1,0 +1,67 @@
+{
+  "versions": {
+    "model_version": "ctr-catboost-1",
+    "feature_version": "production-safe-full-1",
+    "calibration_version": "isotonic-1",
+    "ranking_policy_version": "bounded-policy-1"
+  },
+  "artifacts": [
+    {
+      "path": "artifacts/models/catboost_primary.cbm",
+      "bytes": 21811328,
+      "sha256": "199bf4688a8e495a7a937d0353ec7ac5aeb69f10df25310bf5fbc2bc062f9dff",
+      "load_scope": "online_worker"
+    },
+    {
+      "path": "artifacts/models/calibrator.pkl",
+      "bytes": 3321,
+      "sha256": "8b9281c2d82841f8c98658bdc32a13a33924f5d1062f0e1ccdb9890917b7349c",
+      "load_scope": "online_worker"
+    },
+    {
+      "path": "artifacts/models/feature_builder_serving.pkl",
+      "bytes": 42174012,
+      "sha256": "ccedf488d6c6ce0fa3fa35f8577c3efe8cc6d0826da1c494ba12607f48a6dd0d",
+      "load_scope": "online_worker"
+    },
+    {
+      "path": "artifacts/models/character_text_encoder.pkl",
+      "bytes": 5336274,
+      "sha256": "80bb231e81d5db5c8acfec4400c536b3d82f67ccd9cbc3c73bb66966f5e8e9d3",
+      "load_scope": "publication_time_precompute"
+    },
+    {
+      "path": "artifacts/models/group_prior.pkl",
+      "bytes": 8819,
+      "sha256": "885f82ed731efbb4e554ca7fd45e793d7409adab56b3ad008726c28a1b09a4b1",
+      "load_scope": "online_worker_fallback"
+    },
+    {
+      "path": "artifacts/models/global_prior.json",
+      "bytes": 43,
+      "sha256": "1c002f15274eda1f335d13c601f010f47919da717b435a2e27b6b0ff145a735a",
+      "load_scope": "online_worker_fallback"
+    },
+    {
+      "path": "artifacts/models/ranking_config.json",
+      "bytes": 561,
+      "sha256": "472d089e1eeab4a03036183657e2949d9b8cdc755d41730f50970724b87b51de",
+      "load_scope": "online_worker"
+    },
+    {
+      "path": "artifacts/models/feature_schema.json",
+      "bytes": 4589,
+      "sha256": "34094d6513c128b721ac33550f401ba4c5c6df0973bb8cbe52aa6bd51eabc232",
+      "load_scope": "online_worker"
+    }
+  ],
+  "online_worker_bytes": 64002673,
+  "serving_invariants": {
+    "batch_candidate_inference": true,
+    "probability_calibration": true,
+    "online_text_transformation": false,
+    "safety_missing_behavior": "fail_closed",
+    "model_fallback": "hierarchical app_category/site_category/banner_pos CTR prior, then global CTR",
+    "counter_fallback": "neutral pacing and fatigue"
+  }
+}

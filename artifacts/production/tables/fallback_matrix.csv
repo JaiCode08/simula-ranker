@@ -1,0 +1,6 @@
+failure,behavior,safety_preserved
+model unavailable,hierarchical group CTR prior,True
+character metadata missing,unknown tokens and zero text vector; require safety tier,True
+counter store unavailable,neutral pacing/fatigue; retain hard eligibility,True
+all candidates filtered,house ad or no-ad response,True
+safety feature missing,fail closed,True

@@ -1,0 +1,156 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "required_outputs",
+      "passed": true,
+      "detail": {
+        "required": 14,
+        "missing": []
+      }
+    },
+    {
+      "check": "cold_slice_coverage",
+      "passed": true,
+      "detail": [
+        "all",
+        "cold_app",
+        "cold_character",
+        "cold_device_id",
+        "cold_device_ip",
+        "cold_site"
+      ]
+    },
+    {
+      "check": "slice_counts_valid",
+      "passed": true,
+      "detail": {
+        "all": 206889,
+        "cold_character": 518,
+        "cold_device_id": 35760,
+        "cold_device_ip": 122378,
+        "cold_app": 803,
+        "cold_site": 598
+      }
+    },
+    {
+      "check": "slice_shares_valid",
+      "passed": true,
+      "detail": {
+        "all": 1.0,
+        "cold_character": 0.0025037580538356,
+        "cold_device_id": 0.1728463088902745,
+        "cold_device_ip": 0.5915152569735462,
+        "cold_app": 0.0038813083344208,
+        "cold_site": 0.0028904388343507
+      }
+    },
+    {
+      "check": "slice_probabilities_finite",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "slice_auc_valid",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "character_model_coverage",
+      "passed": true,
+      "detail": [
+        "catboost_metadata_text_no_character_id",
+        "catboost_structured_metadata_only",
+        "catboost_text_only",
+        "catboost_without_character_signals",
+        "full_catboost_with_character_id",
+        "global_ctr",
+        "hierarchical_cohort_prior"
+      ]
+    },
+    {
+      "check": "character_slice_coverage",
+      "passed": true,
+      "detail": [
+        "all",
+        "low_history_character_1_99",
+        "unseen_character"
+      ]
+    },
+    {
+      "check": "unseen_character_sample_consistent",
+      "passed": true,
+      "detail": 518
+    },
+    {
+      "check": "bootstrap_intervals_present",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "bootstrap_intervals_ordered",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "training_history_nonnegative",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "fixed_100_impression_boundary",
+      "passed": true,
+      "detail": {
+        "graduated_primary_model": 178362,
+        "pregraduation_metadata_text": 28009,
+        "cold_character_cohort_prior": 518
+      }
+    },
+    {
+      "check": "selected_probability_matches_route",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "check": "route_probabilities_valid",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "cold_flags_match_zero_history",
+      "passed": true,
+      "detail": 518
+    },
+    {
+      "check": "graduation_flag_matches_boundary",
+      "passed": true,
+      "detail": 178362
+    },
+    {
+      "check": "cohort_source_present",
+      "passed": true,
+      "detail": {
+        "safety_tier\u00d7creator_type\u00d7app_category": 206545,
+        "safety_tier\u00d7creator_type": 344
+      }
+    },
+    {
+      "check": "history_bucket_coverage",
+      "passed": true,
+      "detail": [
+        "0",
+        "1-20",
+        "100+",
+        "21-99"
+      ]
+    },
+    {
+      "check": "character_graduation_table_boundary",
+      "passed": true,
+      "detail": {
+        "characters": 4971,
+        "graduated": 1937
+      }
+    }
+  ]
+}

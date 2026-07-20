@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simula Ranker Demo</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">CTR MODEL · CANDIDATE POLICY</p>
+        <h1>Simula Ranker</h1>
+        <p class="subtitle">Paste JSON, score an impression, or rank a candidate set with the saved model bundle.</p>
+      </div>
+      <div class="model-badge"><span></span> CatBoost + isotonic</div>
+    </header>
+
+    <nav class="tabs" aria-label="Demo mode">
+      <button class="tab active" data-tab="predict">Predict p(click = 1)</button>
+      <button class="tab" data-tab="rank">Rank candidates</button>
+    </nav>
+
+    <section id="predict-panel" class="panel active">
+      <div class="workspace">
+        <article class="editor-card">
+          <div class="card-heading">
+            <div><span class="step">01</span><h2>Impression JSON</h2></div>
+            <button class="secondary" data-load="predict">Reset example</button>
+          </div>
+          <textarea id="predict-input" spellcheck="false" aria-label="Prediction JSON"></textarea>
+          <button class="primary" data-run="predict">Run prediction <span>→</span></button>
+        </article>
+
+        <article class="result-card">
+          <div class="card-heading"><div><span class="step">02</span><h2>Model output</h2></div></div>
+          <div id="predict-empty" class="empty-state">Run the example to see the calibrated click probability.</div>
+          <div id="predict-result" class="hidden">
+            <p class="result-label">CALIBRATED P(CLICK = 1)</p>
+            <div class="probability" id="probability-value">—</div>
+            <div class="meter"><div id="probability-bar"></div></div>
+            <div class="metric-grid">
+              <div><span>Raw pCTR</span><strong id="raw-value">—</strong></div>
+              <div><span>No click</span><strong id="no-click-value">—</strong></div>
+              <div><span>Character</span><strong id="character-value">—</strong></div>
+            </div>
+            <details><summary>Full JSON output</summary><pre id="predict-json"></pre></details>
+          </div>
+          <div id="predict-error" class="error hidden"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="rank-panel" class="panel">
+      <div class="workspace">
+        <article class="editor-card">
+          <div class="card-heading">
+            <div><span class="step">01</span><h2>Context + candidates</h2></div>
+            <button class="secondary" data-load="rank">Reset example</button>
+          </div>
+          <textarea id="rank-input" spellcheck="false" aria-label="Ranking JSON"></textarea>
+          <button class="primary" data-run="rank">Rank candidates <span>→</span></button>
+        </article>
+
+        <article class="result-card">
+          <div class="card-heading"><div><span class="step">02</span><h2>Ranked output</h2></div></div>
+          <div id="rank-empty" class="empty-state">Run the example to compare eligible candidates and policy scores.</div>
+          <div id="rank-result" class="hidden">
+            <div class="winner">
+              <span>WINNER</span>
+              <strong id="winner-id">—</strong>
+              <small id="winner-score">—</small>
+            </div>
+            <div class="summary" id="rank-summary"></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Rank</th><th>Candidate</th><th>pCTR</th><th>Final</th><th>Status</th></tr></thead>
+                <tbody id="rank-table"></tbody>
+              </table>
+            </div>
+            <details><summary>Full JSON output</summary><pre id="rank-json"></pre></details>
+          </div>
+          <div id="rank-error" class="error hidden"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

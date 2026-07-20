@@ -1,0 +1,38 @@
+[
+  {
+    "name": "fold_1",
+    "train_end_exclusive": "2014-10-26T00:00:00+00:00",
+    "validation_start": "2014-10-26T00:00:00+00:00",
+    "validation_end_exclusive": "2014-10-27T00:00:00+00:00",
+    "train_rows": 538949,
+    "validation_rows": 103948,
+    "overlap_rows": 0
+  },
+  {
+    "name": "fold_2",
+    "train_end_exclusive": "2014-10-27T00:00:00+00:00",
+    "validation_start": "2014-10-27T00:00:00+00:00",
+    "validation_end_exclusive": "2014-10-28T00:00:00+00:00",
+    "train_rows": 642897,
+    "validation_rows": 86788,
+    "overlap_rows": 0
+  },
+  {
+    "name": "fold_3",
+    "train_end_exclusive": "2014-10-27T12:00:00+00:00",
+    "validation_start": "2014-10-27T12:00:00+00:00",
+    "validation_end_exclusive": "2014-10-28T12:00:00+00:00",
+    "train_rows": 683673,
+    "validation_rows": 109438,
+    "overlap_rows": 0
+  },
+  {
+    "name": "final",
+    "train_end_exclusive": "2014-10-28T12:00:00+00:00",
+    "validation_start": "2014-10-28T12:00:00+00:00",
+    "validation_end_exclusive": null,
+    "train_rows": 793111,
+    "validation_rows": 206889,
+    "overlap_rows": 0
+  }
+]

@@ -1,0 +1,5 @@
+asset,storage,precomputed,request_path_behavior
+character_features,versioned in-memory cache,"safety, creator, created_at, text SVD, popularity bucket",lookup only
+candidate_features,candidate store/cache,"C-fields, targeting, active state, safety, creative metadata",retrieve and validate
+online_state,low-latency key-value store,"campaign spend, exposure counts, frequency caps",batched multi-get
+model_bundle,worker memory,"CatBoost, calibrator, schema, priors, ranking config",batch inference

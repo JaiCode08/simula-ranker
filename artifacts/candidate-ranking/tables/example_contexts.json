@@ -1,0 +1,109 @@
+[
+  {
+    "example": 1,
+    "title": "Example 1: SFW official character, early turn",
+    "context": {
+      "site_id": "1fbe01fe",
+      "site_domain": "f3845767",
+      "site_category": "28905ebd",
+      "app_id": "ecad2386",
+      "app_domain": "7801e8d9",
+      "app_category": "07d7df22",
+      "device_id": "a99f214a",
+      "device_ip": "c8be21cf",
+      "device_model": "711ee120",
+      "device_type": 1,
+      "device_conn_type": 0,
+      "character_id": "91c0ab3560",
+      "conversation_turn": 1,
+      "hour_dt": "2014-10-21T00:00:00+00:00",
+      "allowed_banner_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    "candidate_count": 10,
+    "eligible_count": 3,
+    "excluded_count": 7,
+    "explored_count": 1,
+    "winner": "example_1_candidate_08"
+  },
+  {
+    "example": 2,
+    "title": "Example 2: Mature community character, late turn",
+    "context": {
+      "site_id": "ceea3181",
+      "site_domain": "6225315b",
+      "site_category": "f028772b",
+      "app_id": "ecad2386",
+      "app_domain": "7801e8d9",
+      "app_category": "07d7df22",
+      "device_id": "a99f214a",
+      "device_ip": "069aaa56",
+      "device_model": "76dc4769",
+      "device_type": 1,
+      "device_conn_type": 0,
+      "character_id": "ef146711f3",
+      "conversation_turn": 11,
+      "hour_dt": "2014-10-21T00:00:00+00:00",
+      "allowed_banner_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    "candidate_count": 10,
+    "eligible_count": 5,
+    "excluded_count": 5,
+    "explored_count": 1,
+    "winner": "example_2_candidate_08"
+  },
+  {
+    "example": 3,
+    "title": "Example 3: Unseen character scored with frozen text and metadata",
+    "context": {
+      "site_id": "85f751fd",
+      "site_domain": "c4e18dd6",
+      "site_category": "50e219e0",
+      "app_id": "f53417e1",
+      "app_domain": "0e8616ad",
+      "app_category": "0f2161f8",
+      "device_id": "a99f214a",
+      "device_ip": "c46f1c26",
+      "device_model": "abbd6ad1",
+      "device_type": 1,
+      "device_conn_type": 0,
+      "character_id": "unseen_demo_astral_cartographer",
+      "conversation_turn": 4,
+      "hour_dt": "2014-10-30T05:00:00+00:00",
+      "allowed_banner_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "character_name": "Astral Cartographer",
+      "character_description": "Maps dream worlds and guides travelers through unfamiliar stars",
+      "safety_tier": "suggestive",
+      "creator_type": "community",
+      "created_at": "2014-10-29T17:00:00+00:00"
+    },
+    "candidate_count": 10,
+    "eligible_count": 4,
+    "excluded_count": 6,
+    "explored_count": 0,
+    "winner": "example_3_candidate_06"
+  }
+]

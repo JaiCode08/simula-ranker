@@ -1,0 +1,180 @@
+======================================================================
+LOADING
+======================================================================
+impressions: 1,000,000 rows, 27 cols
+characters:  5,000 rows, 7 cols
+
+impressions dtypes:
+id                   object
+hour                  int64
+click                 int64
+banner_pos            int64
+site_id              object
+site_domain          object
+site_category        object
+app_id               object
+app_domain           object
+app_category         object
+device_id            object
+device_ip            object
+device_model         object
+device_type           int64
+device_conn_type      int64
+C1                    int64
+C14                   int64
+C15                   int64
+C16                   int64
+C17                   int64
+C18                   int64
+C19                   int64
+C20                   int64
+C21                   int64
+character_id         object
+conversation_turn     int64
+session_msg_count     int64
+dtype: object
+
+characters dtypes:
+character_id             object
+character_name           object
+character_description    object
+safety_tier              object
+creator_type             object
+num_interactions          int64
+created_at               object
+dtype: object
+
+======================================================================
+TIME RANGE
+======================================================================
+min hour: 2014-10-21 00:00:00
+max hour: 2014-10-30 05:00:00
+span: 9 days 05:00:00
+distinct hour buckets: 222
+
+rows per day:
+hour_dt
+2014-10-21    111065
+2014-10-22    143836
+2014-10-23    104452
+2014-10-24     89378
+2014-10-25     90218
+2014-10-26    103948
+2014-10-27     86788
+2014-10-28    142909
+2014-10-29    104450
+2014-10-30     22956
+dtype: int64
+
+======================================================================
+CTR
+======================================================================
+overall CTR: 18.0432%
+
+CTR by day (watch for drift/novelty decay):
+hour_dt
+2014-10-21    0.179183
+2014-10-22    0.166627
+2014-10-23    0.191638
+2014-10-24    0.184329
+2014-10-25    0.192545
+2014-10-26    0.194972
+2014-10-27    0.195465
+2014-10-28    0.165357
+2014-10-29    0.172705
+2014-10-30    0.165534
+Name: click, dtype: float64
+
+CTR by hour-of-day:
+hour_dt
+0     0.192873
+1     0.194458
+2     0.184855
+3     0.186229
+4     0.169747
+5     0.174376
+6     0.178849
+7     0.187864
+8     0.171466
+9     0.167939
+10    0.175406
+11    0.181864
+12    0.185835
+13    0.178654
+14    0.189394
+15    0.197207
+16    0.188967
+17    0.180413
+18    0.177129
+19    0.168149
+20    0.171007
+21    0.174552
+22    0.174224
+23    0.184644
+Name: click, dtype: float64
+
+CTR by conversation_turn (bucketed):
+                       mean   count
+conversation_turn                  
+(0, 1]             0.178983  220094
+(1, 2]             0.180572  139878
+(2, 3]             0.181435  102279
+(3, 5]             0.181488  145216
+(5, 10]            0.180853  194545
+(10, 20]           0.179628  137462
+(20, 1000]         0.181624   60526
+
+CTR by session_msg_count (bucketed):
+                       mean   count
+session_msg_count                  
+(0, 2]             0.179844  153516
+(2, 5]             0.180210  187875
+(5, 10]            0.180067  224250
+(10, 20]           0.180695  245817
+(20, 50]           0.181374  173007
+(50, 100]          0.180226   15303
+(100, 100000]      0.133621     232
+
+======================================================================
+CARDINALITY (drives encoding / hashing strategy)
+======================================================================
+device_ip           547394
+device_id           152548
+device_model          5174
+character_id          4997
+app_id                3139
+site_domain           2905
+site_id               2663
+C14                   2133
+C17                    400
+app_domain             208
+C20                    162
+C19                     65
+C21                     57
+app_category            27
+site_category           21
+C16                      9
+C15                      8
+banner_pos               7
+C1                       7
+device_conn_type         4
+device_type              4
+C18                      4
+dtype: int64
+
+======================================================================
+CHARACTER JOIN COVERAGE
+======================================================================
+impressions with character_id found in characters.csv: 100.0000%
+distinct character_id in impressions: 4,997
+distinct character_id in characters.csv: 5,000
+character_ids in impressions NOT in characters.csv: 0
+
+top 10 characters account for 1.37% of impressions
+top 1% of characters account for 6.30% of impressions
+characters with <=5 impressions total: 52 (1.04% of all characters)
+
+======================================================================
+NULLS
+======================================================================
+Series([], dtype: int64)

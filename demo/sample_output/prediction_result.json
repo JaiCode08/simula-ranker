@@ -1,0 +1,14 @@
+{
+  "prediction": {
+    "raw_pctr": 0.25012016226088857,
+    "p_click": 0.2675304011819526,
+    "p_no_click": 0.7324695988180474,
+    "calibrated": true
+  },
+  "model": {
+    "name": "CatBoost + isotonic calibration",
+    "model_version": "ctr-catboost-1",
+    "calibration_version": "isotonic-1"
+  },
+  "character_known": true
+}

@@ -1,0 +1,36 @@
+column,dtype,non_null,unique
+impression_row_id,int64,1000000,1000000
+id,string,1000000,512673
+hour,int32,1000000,222
+click,int8,1000000,2
+banner_pos,int8,1000000,7
+site_id,string,1000000,2663
+site_domain,string,1000000,2904
+site_category,string,1000000,21
+app_id,string,1000000,3139
+app_domain,string,1000000,208
+app_category,string,1000000,27
+device_id,string,1000000,152539
+device_ip,string,1000000,547281
+device_model,string,1000000,5174
+device_type,int8,1000000,4
+device_conn_type,int8,1000000,4
+C1,int16,1000000,7
+C14,int32,1000000,2133
+C15,int16,1000000,8
+C16,int16,1000000,9
+C17,int16,1000000,400
+C18,int8,1000000,4
+C19,int16,1000000,65
+C20,int32,1000000,162
+C21,int16,1000000,57
+character_id,string,1000000,4997
+conversation_turn,int32,1000000,113
+session_msg_count,int32,1000000,139
+hour_dt,"datetime64[us, UTC]",1000000,222
+character_name,string,1000000,4997
+character_description,string,1000000,4545
+safety_tier,string,1000000,3
+creator_type,string,1000000,2
+num_interactions,int64,1000000,1355
+created_at,"datetime64[us, UTC]",1000000,301

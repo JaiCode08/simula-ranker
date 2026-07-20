@@ -1,0 +1,12 @@
+{
+  "partial_date": "2014-10-30",
+  "hours_utc": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "reason": "The final date is partial; every day is compared on the hours observed that date."
+}

@@ -1,0 +1,424 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "required_outputs",
+      "passed": true,
+      "detail": {
+        "required": 16,
+        "missing": []
+      }
+    },
+    {
+      "check": "required_candidate_counts",
+      "passed": true,
+      "detail": [
+        10,
+        50,
+        100
+      ]
+    },
+    {
+      "check": "benchmark_repetition_count",
+      "passed": true,
+      "detail": [
+        75,
+        75,
+        75
+      ]
+    },
+    {
+      "check": "latency_quantiles_ordered",
+      "passed": true,
+      "detail": [
+        {
+          "candidate_count": 10,
+          "median_latency_ms": 20.4844,
+          "p95_latency_ms": 22.12076,
+          "p99_latency_ms": 22.619878
+        },
+        {
+          "candidate_count": 50,
+          "median_latency_ms": 26.0908,
+          "p95_latency_ms": 27.51633,
+          "p99_latency_ms": 27.97254
+        },
+        {
+          "candidate_count": 100,
+          "median_latency_ms": 33.1844,
+          "p95_latency_ms": 36.07636,
+          "p99_latency_ms": 36.8176
+        }
+      ]
+    },
+    {
+      "check": "benchmark_values_finite_positive",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "p99_under_50ms",
+      "passed": true,
+      "detail": [
+        {
+          "candidate_count": 10,
+          "p99_latency_ms": 22.619878
+        },
+        {
+          "candidate_count": 50,
+          "p99_latency_ms": 27.97254
+        },
+        {
+          "candidate_count": 100,
+          "p99_latency_ms": 36.8176
+        }
+      ]
+    },
+    {
+      "check": "benchmark_scope_disclosed",
+      "passed": true,
+      "detail": [
+        "warm in-process Python; retrieval/counters in memory; decision log serialized, not sent over network"
+      ]
+    },
+    {
+      "check": "raw_benchmark_run_coverage",
+      "passed": true,
+      "detail": {
+        "10": 75,
+        "50": 75,
+        "100": 75
+      }
+    },
+    {
+      "check": "raw_run_latencies_finite",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "benchmark_always_returns_candidate",
+      "passed": true,
+      "detail": 3
+    },
+    {
+      "check": "latency_budget_totals_50ms",
+      "passed": true,
+      "detail": [
+        {
+          "component": "Candidate retrieval",
+          "p99_budget_ms": 8
+        },
+        {
+          "component": "Eligibility filtering",
+          "p99_budget_ms": 3
+        },
+        {
+          "component": "Feature lookup and construction",
+          "p99_budget_ms": 10
+        },
+        {
+          "component": "Batch inference and calibration",
+          "p99_budget_ms": 12
+        },
+        {
+          "component": "Ranking adjustments and sorting",
+          "p99_budget_ms": 4
+        },
+        {
+          "component": "Request handling and network reserve",
+          "p99_budget_ms": 13
+        }
+      ]
+    },
+    {
+      "check": "four_versions_exact",
+      "passed": true,
+      "detail": {
+        "model_version": "ctr-catboost-1",
+        "feature_version": "production-safe-full-1",
+        "calibration_version": "isotonic-1",
+        "ranking_policy_version": "bounded-policy-1"
+      }
+    },
+    {
+      "check": "manifest_hashes_and_sizes",
+      "passed": true,
+      "detail": [
+        {
+          "path": "artifacts/models/catboost_primary.cbm",
+          "valid": true,
+          "load_scope": "online_worker"
+        },
+        {
+          "path": "artifacts/models/calibrator.pkl",
+          "valid": true,
+          "load_scope": "online_worker"
+        },
+        {
+          "path": "artifacts/models/feature_builder_serving.pkl",
+          "valid": true,
+          "load_scope": "online_worker"
+        },
+        {
+          "path": "artifacts/models/character_text_encoder.pkl",
+          "valid": true,
+          "load_scope": "publication_time_precompute"
+        },
+        {
+          "path": "artifacts/models/group_prior.pkl",
+          "valid": true,
+          "load_scope": "online_worker_fallback"
+        },
+        {
+          "path": "artifacts/models/global_prior.json",
+          "valid": true,
+          "load_scope": "online_worker_fallback"
+        },
+        {
+          "path": "artifacts/models/ranking_config.json",
+          "valid": true,
+          "load_scope": "online_worker"
+        },
+        {
+          "path": "artifacts/models/feature_schema.json",
+          "valid": true,
+          "load_scope": "online_worker"
+        }
+      ]
+    },
+    {
+      "check": "manifest_load_scopes_present",
+      "passed": true,
+      "detail": [
+        {
+          "path": "artifacts/models/catboost_primary.cbm",
+          "valid": true,
+          "load_scope": "online_worker"
+        },
+        {
+          "path": "artifacts/models/calibrator.pkl",
+          "valid": true,
+          "load_scope": "online_worker"
+        },
+        {
+          "path": "artifacts/models/feature_builder_serving.pkl",
+          "valid": true,
+          "load_scope": "online_worker"
+        },
+        {
+          "path": "artifacts/models/character_text_encoder.pkl",
+          "valid": true,
+          "load_scope": "publication_time_precompute"
+        },
+        {
+          "path": "artifacts/models/group_prior.pkl",
+          "valid": true,
+          "load_scope": "online_worker_fallback"
+        },
+        {
+          "path": "artifacts/models/global_prior.json",
+          "valid": true,
+          "load_scope": "online_worker_fallback"
+        },
+        {
+          "path": "artifacts/models/ranking_config.json",
+          "valid": true,
+          "load_scope": "online_worker"
+        },
+        {
+          "path": "artifacts/models/feature_schema.json",
+          "valid": true,
+          "load_scope": "online_worker"
+        }
+      ]
+    },
+    {
+      "check": "online_bundle_size_recomputed",
+      "passed": true,
+      "detail": {
+        "bytes": 64002673,
+        "manifest": 64002673
+      }
+    },
+    {
+      "check": "serving_invariants",
+      "passed": true,
+      "detail": {
+        "batch_candidate_inference": true,
+        "probability_calibration": true,
+        "online_text_transformation": false,
+        "safety_missing_behavior": "fail_closed",
+        "model_fallback": "hierarchical app_category/site_category/banner_pos CTR prior, then global CTR",
+        "counter_fallback": "neutral pacing and fatigue"
+      }
+    },
+    {
+      "check": "no_online_text_transformer",
+      "passed": true,
+      "detail": {
+        "text_encoder": null,
+        "cached_character_vectors": 4997
+      }
+    },
+    {
+      "check": "feature_schema_matches_model_order",
+      "passed": true,
+      "detail": 77
+    },
+    {
+      "check": "unknown_character_zero_vector_documented",
+      "passed": true,
+      "detail": "zeros unless precomputed at publication time"
+    },
+    {
+      "check": "cache_inventory_coverage",
+      "passed": true,
+      "detail": [
+        {
+          "asset": "character_features",
+          "storage": "versioned in-memory cache",
+          "precomputed": "safety, creator, created_at, text SVD, popularity bucket",
+          "request_path_behavior": "lookup only"
+        },
+        {
+          "asset": "candidate_features",
+          "storage": "candidate store/cache",
+          "precomputed": "C-fields, targeting, active state, safety, creative metadata",
+          "request_path_behavior": "retrieve and validate"
+        },
+        {
+          "asset": "online_state",
+          "storage": "low-latency key-value store",
+          "precomputed": "campaign spend, exposure counts, frequency caps",
+          "request_path_behavior": "batched multi-get"
+        },
+        {
+          "asset": "model_bundle",
+          "storage": "worker memory",
+          "precomputed": "CatBoost, calibrator, schema, priors, ranking config",
+          "request_path_behavior": "batch inference"
+        }
+      ]
+    },
+    {
+      "check": "fallback_matrix_coverage",
+      "passed": true,
+      "detail": [
+        {
+          "failure": "model unavailable",
+          "behavior": "hierarchical group CTR prior",
+          "safety_preserved": true
+        },
+        {
+          "failure": "character metadata missing",
+          "behavior": "unknown tokens and zero text vector; require safety tier",
+          "safety_preserved": true
+        },
+        {
+          "failure": "counter store unavailable",
+          "behavior": "neutral pacing/fatigue; retain hard eligibility",
+          "safety_preserved": true
+        },
+        {
+          "failure": "all candidates filtered",
+          "behavior": "house ad or no-ad response",
+          "safety_preserved": true
+        },
+        {
+          "failure": "safety feature missing",
+          "behavior": "fail closed",
+          "safety_preserved": true
+        }
+      ]
+    },
+    {
+      "check": "decision_log_complete_candidate_set",
+      "passed": true,
+      "detail": {
+        "retrieved": 100,
+        "logged": 100
+      }
+    },
+    {
+      "check": "decision_log_score_contract",
+      "passed": true,
+      "detail": [
+        "candidate_id",
+        "eligible",
+        "final_score",
+        "pctr",
+        "raw_pctr",
+        "reason_codes"
+      ]
+    },
+    {
+      "check": "decision_log_chosen_present",
+      "passed": true,
+      "detail": "benchmark_candidate_099"
+    },
+    {
+      "check": "decision_log_propensity_and_versions",
+      "passed": true,
+      "detail": {
+        "propensity": 1.0,
+        "versions": {
+          "model_version": "ctr-catboost-1",
+          "feature_version": "production-safe-full-1",
+          "calibration_version": "isotonic-1",
+          "ranking_policy_version": "bounded-policy-1"
+        }
+      }
+    },
+    {
+      "check": "decision_log_dependency_status",
+      "passed": true,
+      "detail": {
+        "model": "primary_catboost",
+        "counters": "available"
+      }
+    },
+    {
+      "check": "latency_figure_readable",
+      "passed": true,
+      "detail": [
+        960,
+        1600,
+        4
+      ]
+    },
+    {
+      "check": "architecture_diagram_readable",
+      "passed": true,
+      "detail": [
+        1360,
+        2560,
+        4
+      ]
+    },
+    {
+      "check": "production_report_sections",
+      "passed": true,
+      "detail": [
+        "online serving flow",
+        "latency target",
+        "cache and precompute",
+        "fallback behavior",
+        "logging and feedback",
+        "limitations and next steps"
+      ]
+    },
+    {
+      "check": "final_recording_structure",
+      "passed": true,
+      "detail": [
+        "problem framing",
+        "dataset observations",
+        "time validation",
+        "cold start",
+        "candidate ranking",
+        "drift and adaptation",
+        "production serving"
+      ]
+    }
+  ]
+}

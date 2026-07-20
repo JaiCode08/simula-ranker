@@ -1,0 +1,9 @@
+feature,availability,reason,usage
+"banner_pos, site_*, app_*, device_*, C*",safe,Candidate/context values available at impression time,primary
+"character_id, name, description, safety_tier, creator_type, created_at",safe,Character metadata available before scoring,primary
+conversation_turn,safe,Current turn is known when the ad is rendered,primary
+hour-derived features,safe,Serving timestamp is known,primary
+session_msg_count,caution,May be final session length and unavailable at an earlier impression,diagnostic_only
+num_interactions,caution,Snapshot time is unknown and may include future activity,diagnostic_only
+target-derived CTR encodings,caution,Must be ordered or fit on past training rows only,excluded
+frequency counts,safe_with_control,Fit on the historical training window only; unseen maps to zero,primary

@@ -1,0 +1,136 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "required_artifacts",
+      "passed": true,
+      "detail": {
+        "required": 35,
+        "missing_shared": [],
+        "missing_ctr_pred": []
+      }
+    },
+    {
+      "check": "prepared_row_count",
+      "passed": true,
+      "detail": 1000000
+    },
+    {
+      "check": "character_join_coverage",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "target_domain",
+      "passed": true,
+      "detail": [
+        0,
+        1
+      ]
+    },
+    {
+      "check": "internal_row_key_unique",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "source_id_issue_documented",
+      "passed": true,
+      "detail": 663477
+    },
+    {
+      "check": "final_split_counts",
+      "passed": true,
+      "detail": {
+        "name": "final",
+        "train_end_exclusive": "2014-10-28T12:00:00+00:00",
+        "validation_start": "2014-10-28T12:00:00+00:00",
+        "validation_end_exclusive": null,
+        "train_rows": 793111,
+        "validation_rows": 206889,
+        "overlap_rows": 0
+      }
+    },
+    {
+      "check": "all_splits_disjoint",
+      "passed": true,
+      "detail": {
+        "fold_1": 0,
+        "fold_2": 0,
+        "fold_3": 0,
+        "final": 0
+      }
+    },
+    {
+      "check": "prediction_row_counts",
+      "passed": true,
+      "detail": {
+        "baseline": 206889,
+        "main": 206889
+      }
+    },
+    {
+      "check": "prediction_keys_unique",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "prediction_keys_match",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "probabilities_finite",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "probabilities_bounded",
+      "passed": true,
+      "detail": {
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "check": "major_model_metrics",
+      "passed": true,
+      "detail": [
+        "global_prior",
+        "group_prior",
+        "hashed_logistic",
+        "catboost_raw",
+        "catboost_calibrated"
+      ]
+    },
+    {
+      "check": "slice_coverage",
+      "passed": true,
+      "detail": {
+        "models": 5,
+        "slices": 20,
+        "rows": 100
+      }
+    },
+    {
+      "check": "ablation_coverage",
+      "passed": true,
+      "detail": [
+        "core",
+        "character_id",
+        "structured",
+        "text",
+        "conversation",
+        "full",
+        "no_device_ip",
+        "no_device_id",
+        "diagnostic"
+      ]
+    },
+    {
+      "check": "bootstrap_intervals_present",
+      "passed": true,
+      "detail": true
+    }
+  ]
+}

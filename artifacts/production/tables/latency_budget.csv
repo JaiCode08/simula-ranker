@@ -1,0 +1,7 @@
+component,p99_budget_ms
+Candidate retrieval,8
+Eligibility filtering,3
+Feature lookup and construction,10
+Batch inference and calibration,12
+Ranking adjustments and sorting,4
+Request handling and network reserve,13

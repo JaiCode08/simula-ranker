@@ -1,0 +1,275 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "required_outputs",
+      "passed": true,
+      "detail": {
+        "required": 7,
+        "missing": []
+      }
+    },
+    {
+      "check": "three_required_contexts",
+      "passed": true,
+      "detail": [
+        "Example 1: SFW official character, early turn",
+        "Example 2: Mature community character, late turn",
+        "Example 3: Unseen character scored with frozen text and metadata"
+      ]
+    },
+    {
+      "check": "example_1_candidate_count",
+      "passed": true,
+      "detail": 10
+    },
+    {
+      "check": "example_1_unique_ids",
+      "passed": true,
+      "detail": 10
+    },
+    {
+      "check": "example_1_eligibility_mix",
+      "passed": true,
+      "detail": {
+        "eligible": 3,
+        "excluded": 7
+      }
+    },
+    {
+      "check": "example_1_contiguous_ranks",
+      "passed": true,
+      "detail": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "check": "example_1_excluded_not_scored",
+      "passed": true,
+      "detail": 7
+    },
+    {
+      "check": "example_1_reason_codes",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_1_finite_scores",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_1_probability_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_1_pacing_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_1_fatigue_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_1_quality_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_1_exploration_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_1_policy_formula",
+      "passed": true,
+      "detail": 6.245004513516506e-17
+    },
+    {
+      "check": "example_1_safety_compatible",
+      "passed": true,
+      "detail": [
+        "sfw"
+      ]
+    },
+    {
+      "check": "example_2_candidate_count",
+      "passed": true,
+      "detail": 10
+    },
+    {
+      "check": "example_2_unique_ids",
+      "passed": true,
+      "detail": 10
+    },
+    {
+      "check": "example_2_eligibility_mix",
+      "passed": true,
+      "detail": {
+        "eligible": 5,
+        "excluded": 5
+      }
+    },
+    {
+      "check": "example_2_contiguous_ranks",
+      "passed": true,
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "check": "example_2_excluded_not_scored",
+      "passed": true,
+      "detail": 5
+    },
+    {
+      "check": "example_2_reason_codes",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_2_finite_scores",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_2_probability_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_2_pacing_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_2_fatigue_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_2_quality_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_2_exploration_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_2_policy_formula",
+      "passed": true,
+      "detail": 4.163336342344337e-17
+    },
+    {
+      "check": "example_2_safety_compatible",
+      "passed": true,
+      "detail": [
+        "mature",
+        "sfw",
+        "suggestive"
+      ]
+    },
+    {
+      "check": "example_3_candidate_count",
+      "passed": true,
+      "detail": 10
+    },
+    {
+      "check": "example_3_unique_ids",
+      "passed": true,
+      "detail": 10
+    },
+    {
+      "check": "example_3_eligibility_mix",
+      "passed": true,
+      "detail": {
+        "eligible": 4,
+        "excluded": 6
+      }
+    },
+    {
+      "check": "example_3_contiguous_ranks",
+      "passed": true,
+      "detail": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "check": "example_3_excluded_not_scored",
+      "passed": true,
+      "detail": 6
+    },
+    {
+      "check": "example_3_reason_codes",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_3_finite_scores",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_3_probability_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_3_pacing_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_3_fatigue_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_3_quality_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_3_exploration_bounds",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "example_3_policy_formula",
+      "passed": true,
+      "detail": 5.204170427930421e-17
+    },
+    {
+      "check": "example_3_safety_compatible",
+      "passed": true,
+      "detail": [
+        "sfw",
+        "suggestive"
+      ]
+    },
+    {
+      "check": "unseen_character_uses_frozen_text_metadata",
+      "passed": true,
+      "detail": 4
+    },
+    {
+      "check": "ineligible_candidates_never_explored",
+      "passed": true,
+      "detail": 18
+    }
+  ]
+}

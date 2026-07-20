@@ -1,0 +1,40 @@
+{
+  "winner": "candidate_08",
+  "summary": {
+    "candidate_count": 4,
+    "eligible_count": 3,
+    "excluded_count": 1,
+    "exploration_enabled": false
+  },
+  "ranked_candidates": [
+    {
+      "rank": 1,
+      "candidate_id": "candidate_08",
+      "eligible": true,
+      "pctr": 0.2675304011819526,
+      "final_score": 0.1823210263970458
+    },
+    {
+      "rank": 2,
+      "candidate_id": "candidate_10",
+      "eligible": true,
+      "pctr": 0.18417231364956438,
+      "final_score": 0.057047374152952565
+    },
+    {
+      "rank": 3,
+      "candidate_id": "candidate_09",
+      "eligible": true,
+      "pctr": 0.11668082696120079,
+      "final_score": 0.04952951513699177
+    },
+    {
+      "rank": null,
+      "candidate_id": "candidate_inactive",
+      "eligible": false,
+      "pctr": null,
+      "final_score": null,
+      "reason_codes": ["ineligible:inactive_campaign"]
+    }
+  ]
+}

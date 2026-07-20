@@ -1,0 +1,6 @@
+route,cohort_source,impressions,ctr,mean_selected_pctr
+cold_character_cohort_prior,safety_tier×creator_type×app_category,518,0.1776061776061776,0.17596404398285112
+graduated_primary_model,safety_tier×creator_type,308,0.09090909090909091,0.12181598413136692
+graduated_primary_model,safety_tier×creator_type×app_category,178054,0.16795466543857482,0.17132441570838003
+pregraduation_metadata_text,safety_tier×creator_type,36,0.08333333333333333,0.11440542853375879
+pregraduation_metadata_text,safety_tier×creator_type×app_category,27973,0.1717370321381332,0.17826096219968293
