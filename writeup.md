@@ -91,5 +91,8 @@ Cached: character TF-IDF+SVD vectors, candidate metadata/targeting/safety, and t
 
 If the model fails, I fall back to the cohort prior and then global CTR. If counters fail, I use neutral pacing/fatigue while keeping hard eligibility. The benchmark is warm, local, and in-process with no network, concurrency, or cold start, so it shows the compute fits the budget rather than proving deployed latency.
 
+Diagram visualization in [mermaid](artifacts/production/production-system.mmd) and [image](artifacts/diagrams/production-serving.png)
+
+
 ## Limitations
 The data only covers nine days and Oct 30 is partial, so drift conclusions need more history. The logs only contain the displayed ad, not the candidate set, so they cannot causally evaluate the ranking policy. The policy metadata and counterfactual demos are synthetic. The latency benchmark is also local and excludes network time and concurrent traffic.
